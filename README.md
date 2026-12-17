@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="assets/night-desk.svg" width="100%" alt="喵？">
+  <img src="assets/neofetch.svg" width="100%" alt="喵？">
 </p>
