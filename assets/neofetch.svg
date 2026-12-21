@@ -25,7 +25,7 @@
 
   <g font-size="14">
     <text x="200" y="156"><tspan class="l">domains</tspan><tspan x="320" class="v">桌面 · Web · 小程序</tspan></text>
-    <text x="200" y="178"><tspan class="l">languages</tspan><tspan x="320" class="v">Python · Rust</tspan></text>
+    <text x="200" y="178"><tspan class="l">languages</tspan><tspan x="320" class="v">Python</tspan></text>
     <text x="200" y="200"><tspan class="l">now</tspan><tspan x="320" class="v">写点小工具</tspan></text>
   </g>
 
