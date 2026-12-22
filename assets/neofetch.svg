@@ -1,18 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 236" width="100%" role="img" aria-label="neofetch 风格的个人信息面板">
   <style>
+    svg { --fg: #24292f; --muted: #59636e; --accent: #0f766e; --line: #d8dee4; }
+    @media (prefers-color-scheme: dark) {
+      svg { --fg: #c9d1d9; --muted: #5b708c; --accent: #3fd0c9; --line: #21262d; }
+    }
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Microsoft YaHei", monospace; }
-    .l { fill: #3fd0c9; }
-    .v { fill: #c9d1d9; }
-    .m { fill: #5b708c; }
+    .l { fill: var(--accent); }
+    .v { fill: var(--fg); }
+    .m { fill: var(--muted); }
+    .rule { stroke: var(--line); }
+    .cursor { fill: var(--accent); }
   </style>
-
-  <rect x="0" y="0" width="720" height="236" fill="#0d1117"/>
 
   <circle cx="28" cy="24" r="5" fill="#ff5f57"/>
   <circle cx="48" cy="24" r="5" fill="#febc2e"/>
   <circle cx="68" cy="24" r="5" fill="#28c840"/>
   <text x="360" y="29" text-anchor="middle" font-size="12" class="m">lisselde_e: ~</text>
-  <line x1="0" y1="48" x2="720" y2="48" stroke="#21262d" stroke-width="1"/>
+  <line x1="0" y1="48" x2="720" y2="48" class="rule" stroke-width="1"/>
 
   <g class="l" font-size="16">
     <text x="56" y="156" xml:space="preserve">  /\_/\</text>
@@ -29,7 +33,7 @@
     <text x="200" y="200"><tspan class="l">now</tspan><tspan x="320" class="v">写点小工具</tspan></text>
   </g>
 
-  <rect x="396" y="188" width="8" height="14" fill="#3fd0c9">
+  <rect class="cursor" x="396" y="188" width="8" height="14">
     <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.48;.5;.98;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 </svg>
